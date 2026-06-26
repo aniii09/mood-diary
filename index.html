@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Analyzer Diary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>🧠 Mood Analyzer Diary</h1>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+        <h2>Your Personal AI Journal</h2>
+
+        <p>
+            Write about your day, analyze your mood,
+            save memories and track your daily life.
+        </p>
+    </section>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Left Side -->
+
+        <div class="left-panel">
+
+            <div class="card">
+
+                <h2>✍️ Write About Your Day</h2>
+
+                <textarea
+                    id="diaryInput"
+                    placeholder="Tell me about your day..."
+                ></textarea>
+
+                <button id="analyzeBtn">
+                    Analyze Mood
+                </button>
+
+                <button id="saveBtn">
+                    Save Entry
+                </button>
+
+            </div>
+
+            <!-- Mood Result -->
+
+            <div class="card">
+
+                <h2>😊 Mood Analysis</h2>
+
+                <div id="moodResult">
+
+                    Start writing to analyze your mood.
+
+                </div>
+
+            </div>
+
+            <!-- Highlights -->
+
+            <div class="card">
+
+                <h2>⭐ Today's Highlights</h2>
+
+                <ul id="highlightList">
+
+                    <li>No highlights yet.</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="right-panel">
+
+            <!-- Routine Planner -->
+
+            <div class="card">
+
+                <h2>📅 Daily Routine Planner</h2>
+
+                <input
+                    type="text"
+                    id="routineInput"
+                    placeholder="Add a task..."
+                >
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+                <ul id="routineList"></ul>
+
+            </div>
+
+            <!-- Assistant -->
+
+            <div class="card">
+
+                <h2>🤖 Personal Assistant</h2>
+
+                <p id="assistantText">
+
+                    Welcome! Write your diary and I'll help
+                    understand your mood.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Diary Timeline -->
+
+    <section class="timeline-section">
+
+        <h2>📖 Diary Timeline</h2>
+
+        <div id="entriesContainer">
+
+            <!-- Saved entries appear here -->
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
